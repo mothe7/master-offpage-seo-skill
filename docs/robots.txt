@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mothe7.github.io/master-offpage-seo-skill/sitemap.xml

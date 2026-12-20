@@ -1,0 +1,16 @@
+---
+description: Enforce quality-first off-page SEO mode boundaries, website isolation, and human approval gates.
+globs:
+  - "agents/**"
+  - "modules/**"
+  - "integrations/**"
+  - "database/**"
+  - ".agents/skills/master-offpage-seo/**"
+alwaysApply: false
+---
+
+When working on off-page SEO tasks in this repository, read and follow `.agents/skills/master-offpage-seo/SKILL.md` (source of truth):
+- Enforce Mode A (`RESEARCH`) by default, Mode B (`CONTENT_PREP`) for brief/draft QA with post-edit re-approval invalidation, and Mode C (`CREATION`) strictly with DB-verified `human_approved = true` + SHA-256 `SubmissionApprovalBindingRecord`.
+- Enforce strict `(tenant_id, website_id)` isolation across DB queries, caches, exports, and Google Sheets workbooks (`v1.0.0`, 15 tabs, 6 Dashboard columns).
+- Keep `search-engine-submission` strictly `INDEXING_ONLY`; keep `PUBLISHED`, `LINK_DETECTED`, and `LINK_VERIFIED` separate; keep missing third-party metrics as `DATA UNAVAILABLE` (never `0`).
+- Use repository `.venv` (`.\.venv\Scripts\master-offpage-seo.exe` / `.\launch.ps1` on Windows, `./.venv/bin/master-offpage-seo` / `./launch.sh` on POSIX) and allowlisted CLI commands (`validate-skill`, `status`, `init-db`, `backup`, `dashboard`, `report`, `adapter-sync`).

@@ -1,0 +1,18 @@
+# CLAUDE.md — Master Off-Page SEO Workspace Instructions
+
+Source of truth: `.agents/skills/master-offpage-seo/SKILL.md` (and `references/`). Read `SKILL.md` before running any off-page SEO workflow.
+
+## Non-Negotiable Guardrails (Checkpoints 6–12)
+- Enforce strict `(tenant_id, website_id)` isolation on all DB queries, caches, exports, and Google Sheets workbooks (`v1.0.0`, 15 tabs, 6 Dashboard columns).
+- Enforce operating modes strictly:
+  - `RESEARCH` (default): discovery, competitor analysis, quality/spam audit, on-demand verification/monitoring, read-only reporting, Sheets sync. Never submit or publish.
+  - `CONTENT_PREP`: brief intake, drafting, duplicate/healthcare QA, append-only versions. Never auto-approve or auto-publish; post-approval edits invalidate prior approval.
+  - `CREATION`: requires explicit user request AND DB-verified `human_approved = true` + SHA-256 `SubmissionApprovalBindingRecord`. Never bypass CAPTCHAs, logins, OTP, `do_not_contact` outreach blocks, or moderation rules.
+- Preserve `DATA UNAVAILABLE`, `INSUFFICIENT`, `NOT APPLICABLE`, and genuine `0.0` separately; label proxy public signals separately from DA/PA/Moz Spam/GSC.
+- Keep `search-engine-submission` strictly `INDEXING_ONLY` (excluded from backlink totals and `Live Backlinks`). Keep `PUBLISHED`, `LINK_DETECTED`, and `LINK_VERIFIED` distinct.
+- Never scrape Google/Bing SERPs with automated browsers.
+
+## Safe Python CLI Execution
+Use the repository virtual environment (Windows: `.\.venv\Scripts\master-offpage-seo.exe` or `.\launch.ps1`, POSIX: `./.venv/bin/master-offpage-seo` or `./launch.sh`) with the allowlisted CLI:
+- `validate-skill`, `status`, `init-db`, `backup`, `dashboard`, `report`, `adapter-sync` via `master-offpage-seo` or `-m agents.orchestrator`.
+- Keep all business logic inside existing Python orchestrators/facades (`agents/`, `modules/`, `database/`, `integrations/`); remember Markdown instructions are non-deterministic—never bypass DB constraints or `SubmissionSafetyGate`.

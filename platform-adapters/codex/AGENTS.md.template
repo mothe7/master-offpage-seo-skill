@@ -1,0 +1,9 @@
+# AGENTS.md — Workspace Instructions (Master Off-Page SEO Agent)
+
+- Always load `.agents/skills/master-offpage-seo/SKILL.md` (source of truth) before running off-page SEO workflows.
+- Default to Mode A (`RESEARCH`); allow Mode B (`CONTENT_PREP`) for brief/draft QA only; never trigger Mode C (`CREATION`), publishing, or outreach without explicit user request and DB-verified `human_approved = true` + SHA-256 `SubmissionApprovalBindingRecord`.
+- Maintain strict `(tenant_id, website_id)` isolation across DB queries, caches, exports, and Google Sheets workbooks (`v1.0.0`, 15 tabs, 6 Dashboard columns).
+- Preserve `DATA UNAVAILABLE`, `INSUFFICIENT`, `NOT APPLICABLE`, and genuine numeric `0.0` separately; label proxy signals separately from verified DA/PA/Moz Spam/GSC.
+- Keep `search-engine-submission` strictly `INDEXING_ONLY` (excluded from backlink totals and `Live Backlinks`) and keep `PUBLISHED`, `LINK_DETECTED`, and `LINK_VERIFIED` separate.
+- Never scrape Google/Bing SERPs with automated browsers and never run unauthorized background daemons.
+- Execute Python via repository `.venv` (`.\.venv\Scripts\master-offpage-seo.exe` / `.\launch.ps1` on Windows, `./.venv/bin/master-offpage-seo` / `./launch.sh` on POSIX) using allowlisted CLI subcommands (`validate-skill`, `status`, `init-db`, `backup`, `dashboard`, `report`, `adapter-sync`).

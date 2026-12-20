@@ -1,6 +1,17 @@
-# Master Off-Page SEO — Universal AI Agent Skill Package (`Package B`)
+# Master Off-Page SEO — Universal AI Agent Skill (`Package B`)
 
-Standalone platform-neutral AI agent skill package for quality-first, multi-website off-page SEO orchestration.
+[![Release](https://img.shields.io/github/v/release/mothe7/master-offpage-seo-skill)](https://github.com/mothe7/master-offpage-seo-skill/releases/tag/v0.1.0)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Agents](https://img.shields.io/badge/AI%20Agents-Antigravity%20%7C%20Claude%20Code%20%7C%20Codex%20%7C%20Cursor-brightgreen)](#6-platform-specific-adapter-references)
+
+**Master Off-Page SEO** is a standalone, platform-neutral **AI agent skill** for quality-first, multi-website off-page SEO orchestration—built for **Google Antigravity**, **Claude Code**, **OpenAI Codex**, **Cursor**, and custom LLM/MCP agents. It guides AI agents through backlink discovery, competitor gap analysis, 100-point platform scoring, spam risk detection, healthcare/editorial QA, human-approved submissions, and Google Sheets reporting without sacrificing safety.
+
+### Quick Start (Clone & Validate)
+
+```bash
+git clone https://github.com/mothe7/master-offpage-seo-skill.git
+python master-offpage-seo-skill/.agents/skills/master-offpage-seo/scripts/validate_skill.py --standalone --json
+```
 
 > **Important Scope Notice:** This **Universal AI Agent Skill Package (`Package B`)** contains the canonical skill (`SKILL.md`), progressive references (`operating-modes.md`, `quality-and-safeguards.md`, `categories-14.md`), standalone validator (`validate_skill.py`), generic integration specification (`GENERIC_AGENT_SPEC.md`), and platform adapter templates/docs (`antigravity`, `claude-code`, `codex`, `cursor`). It does **not** include the Python automation engine (`agents/`, `modules/`, `database/`, `integrations/`), pre-built databases, or any paid third-party AI/SEO API keys. To run database migrations, scoring, verification, reporting, or Google Sheets sync locally, install **Package A (Complete Portable Software Package)** or **Package C (Developer Source Package)**.
 

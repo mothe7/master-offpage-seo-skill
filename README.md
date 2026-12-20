@@ -133,3 +133,11 @@ python .agents/skills/master-offpage-seo/scripts/validate_skill.py --standalone 
 
 - Standalone Package B cannot initialize SQLite databases, run Alembic migrations, score platforms, verify backlinks, or sync Google Sheets by itself without installing Package A or Package C.
 - Antigravity workspace discovery and offline CLI/validator/adapter parity scripts have been tested in this repository; live `Claude Code`, `OpenAI Codex CLI`, and `Cursor` IDE interactive sessions, native macOS/Linux runtimes, and live Google/publisher APIs have **not** been tested live.
+
+---
+
+## 11. Contributing & Support
+
+- **Issues & Pull Requests:** Found a bug or want to improve a platform adapter? Open an issue or PR at [mothe7/master-offpage-seo-skill](https://github.com/mothe7/master-offpage-seo-skill).
+- **Support the Project:** If this skill saves you time, consider starring the repository or sponsoring via [GitHub Sponsors](https://github.com/sponsors/mothe7).
+

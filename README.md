@@ -147,7 +147,18 @@ python .agents/skills/master-offpage-seo/scripts/validate_skill.py --standalone 
 
 ---
 
-## 11. Contributing & Support
+## 11. Frequently Asked Questions (FAQ)
+
+- **Which AI coding agents support this SEO skill?**
+  Google Antigravity, Claude Code, OpenAI Codex, Cursor, and any custom agent or MCP server following [`platform-adapters/GENERIC_AGENT_SPEC.md`](platform-adapters/GENERIC_AGENT_SPEC.md).
+- **Does it automatically submit backlinks or bypass CAPTCHAs?**
+  No. `RESEARCH` is the default mode, and `CREATION` requires explicit user request plus per-item `human_approved = true` binding. CAPTCHAs, OTPs, logins, moderation, and `do_not_contact` flags are never bypassed.
+- **Does it require paid SEO or LLM API keys?**
+  No. Standalone Package B requires zero paid API keys.
+
+---
+
+## 12. Contributing & Support
 
 - **Issues & Pull Requests:** Found a bug or want to improve a platform adapter? Open an issue or PR at [mothe7/master-offpage-seo-skill](https://github.com/mothe7/master-offpage-seo-skill).
 - **Support the Project:** If this skill saves you time, consider starring the repository or sponsoring via [GitHub Sponsors](https://github.com/sponsors/mothe7).
